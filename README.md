@@ -124,8 +124,8 @@ Additional important scenarios identified but not implemented are documented in 
 
 ## AI / LLM Usage
 
-**Model:** GPT-5.6 Luna
+**Model:** ChatGPT (GPT-6)
 
 AI assistance was used for test design discussions, API automation structure, code review, debugging, and documentation.
 
-All generated suggestions and code were reviewed, adapted, and validated by the candidate.
+All generated suggestions and code were reviewed, adapted, and validated by me.
